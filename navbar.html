@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        #main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: pink;
+            padding: 40px 40px;
+        }
+
+        #title h1 {
+            margin: 0;
+            font-size: 40px;
+            font-weight: 500px;
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(38, 19, 164);
+        }
+
+        .button {
+            display: flex;
+            gap: 12px;
+        }
+
+        .button button {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            background: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .button button:hover {
+            background: blueviolet;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div id="main">
+            <div id="title">
+                <h1>Nav Title</h1>
+            </div>
+
+            <div class="button">
+                <button>Home</button>
+                <button>About</button>
+                <button>Skills</button>
+                <button>Projects</button>
+                <button>Contacts</button>
+            </div>
+        </div>
+    </nav>
+</body>
+
+</html>
